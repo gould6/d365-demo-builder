@@ -1,0 +1,156 @@
+﻿{
+    "metadata":  {
+                     "demo_id":  "DEMO-FLORA-20261202",
+                     "client_name":  "Flora Food Group",
+                     "industry":  "Food \u0026 Beverage (FMCG â€“ plant-based spreads \u0026 dairy alternatives)",
+                     "module_primary":  "Customer Service",
+                     "module_supporting":  [
+
+                                           ],
+                     "created_date":  "2026-12-02",
+                     "realism_level":  "2",
+                     "demo_duration_min":  "10-15 (free-roam with guided flow)"
+                 },
+    "branding":  {
+                     "primary_color":  "#0D3B30",
+                     "secondary_color":  "#FAF5EB",
+                     "accent_color":  "#61A229",
+                     "logo_url":  "Text wordmark (no external assets â€“ offline file)",
+                     "brand_notes":  "Bottle green + warm cream; natural, friendly, plant-based tone. D365 app header themed in Flora green (OOB theming)."
+                 },
+    "personas":  [
+                     {
+                         "name":  "Emma Clarke",
+                         "role":  "Store Operations Manager, GreenLeaf Grocers (retail customer)",
+                         "responsibilities":  "Receives chilled deliveries, owns on-shelf availability for the Leeds store",
+                         "pain_points":  "Long phone waits, has to repeat herself, repeat cold-chain failures"
+                     },
+                     {
+                         "name":  "Jordan Hayes",
+                         "role":  "Customer Service Agent (Customer Service Hub), Flora Food Group",
+                         "responsibilities":  "Handles B2B retailer chats, logs and resolves cases",
+                         "pain_points":  "Swivel-chairing between systems, no single customer view, slow internal hand-offs"
+                     }
+                 ],
+    "champion_scenarios":  [
+                               "New email case auto-created and routed to the Retail B2B – Chilled queue (Case management agent autofill)",
+                               "Agent picks the case from the dashboard / queue",
+                               "Phone to Case business process flow: Identify → Research → Resolve",
+                               "Copilot case summary, Q\u0026A grounded in knowledge, similar cases",
+                               "Teams linked chat with Logistics + SharePoint file",
+                               "Copilot-drafted email reply and case resolution"
+                           ],
+    "pain_points":  [
+                        "Disjointed service",
+                        "Waiting times on phone",
+                        "No single view of the customer"
+                    ],
+    "golden_path_steps":  [
+                              {
+                                  "step":  0,
+                                  "screen":  "Home slide",
+                                  "action":  "Sign in as Jordan"
+                              },
+                              {
+                                  "step":  1,
+                                  "screen":  "Customer Service Representative Dashboard",
+                                  "action":  "Review lists + 6 charts; new case notification arrives"
+                              },
+                              {
+                                  "step":  2,
+                                  "screen":  "Dashboard / Queues view",
+                                  "action":  "Select queue item → Pick"
+                              },
+                              {
+                                  "step":  3,
+                                  "screen":  "Case form (Summary/Details/Case Relationships/SLA/Related)",
+                                  "action":  "Explore tabs, Copilot prompts"
+                              },
+                              {
+                                  "step":  4,
+                                  "screen":  "BPF Identify flyout",
+                                  "action":  "Find Contact → Next Stage"
+                              },
+                              {
+                                  "step":  5,
+                                  "screen":  "Knowledge search + Teams chats pane",
+                                  "action":  "Link KA-01120, linked Teams chat"
+                              },
+                              {
+                                  "step":  6,
+                                  "screen":  "BPF Research flyout",
+                                  "action":  "Research Done → Next Stage"
+                              },
+                              {
+                                  "step":  7,
+                                  "screen":  "Email form + Copilot draft",
+                                  "action":  "Resolve the problem → Use text → Send"
+                              },
+                              {
+                                  "step":  8,
+                                  "screen":  "BPF Resolve + Resolve Case dialog",
+                                  "action":  "Inform and Confirm → Finish → Resolve"
+                              }
+                          ],
+    "sample_data":  {
+                        "accounts":  12,
+                        "contacts":  14,
+                        "cases":  22,
+                        "knowledge_articles":  3,
+                        "other":  "Delivery note DN-55821, Flora product catalogue"
+                    },
+    "features":  {
+                     "approval_workflows":  false,
+                     "what_if_analysis":  false,
+                     "ai_summaries":  true,
+                     "predictive_scoring":  false,
+                     "knowledge_integration":  true,
+                     "resource_forecasting":  false,
+                     "teams_integration":  true,
+                     "custom_features":  [
+                                             "Sentiment analysis",
+                                             "Customer Intent agent",
+                                             "Case management agent autofill",
+                                             "SharePoint document in Teams"
+                                         ]
+                 },
+    "copilot_prompts":  [
+                            {
+                                "screen":  "Conversation",
+                                "suggested_prompts":  [
+                                                          "Summarize the conversation",
+                                                          "Suggest a reply"
+                                                      ]
+                            },
+                            {
+                                "screen":  "Case form",
+                                "suggested_prompts":  [
+                                                          "How do I handle a chilled delivery temperature excursion?",
+                                                          "Draft an email to resolve the problem"
+                                                      ]
+                            }
+                        ],
+    "microsoft_references":  [
+                                 {
+                                     "feature":  "Real-time sentiment analysis",
+                                     "docs_link":  "https://learn.microsoft.com/dynamics365/customer-service/administer/configure-sentiment-analysis",
+                                     "relevance":  "Chat sentiment"
+                                 },
+                                 {
+                                     "feature":  "Case management agent",
+                                     "docs_link":  "https://learn.microsoft.com/dynamics365/customer-service/administer/case-management-agent",
+                                     "relevance":  "Case autofill"
+                                 },
+                                 {
+                                     "feature":  "Copilot in Customer Service",
+                                     "docs_link":  "https://learn.microsoft.com/dynamics365/customer-service/use/copilot-overview",
+                                     "relevance":  "Summaries, Ask a question, Draft email"
+                                 },
+                                 {
+                                     "feature":  "Collaborate with Microsoft Teams",
+                                     "docs_link":  "https://learn.microsoft.com/dynamics365/customer-service/use/teams-collaboration",
+                                     "relevance":  "Swarming with Logistics"
+                                 }
+                             ],
+    "build_notes":  "Single self-contained HTML replicating Customer Service Hub (sitemap, command bars with overflow, views + view selector, grids with sort/filter/selection, BPF flyouts, form tabs, timeline, productivity pane, Copilot side pane, Teams pane, notifications, dialogs, quick create, global search). Demo guide checklist with \u0027Show me where\u0027 hints."
+}
