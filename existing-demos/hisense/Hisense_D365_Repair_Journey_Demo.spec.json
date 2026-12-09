@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "demo_id": "hisense-eu-repair-journey-2026-12",
+    "client": "Hisense Europe (Spain market scenario)",
+    "industry": "Consumer electronics & home appliances",
+    "module": "Field Service (primary) + Contact Center / Copilot Service workspace + Customer Service",
+    "realism_level": 2,
+    "realism_note": "Out-of-box D365 + Copilot and standard agents. Two clearly labelled extensions: live SAP Commerce (Hybris) warranty card and partner allocation scoring.",
+    "duration": "15 min live (13 guided steps)",
+    "file": "Hisense_D365_Repair_Journey_Demo.html",
+    "source_brief": "Hisense_Video_Demo_Brief.docx – \"One owner, one next action\""
+  },
+  "branding": {
+    "primary": "#009999",
+    "header_theme": "#00797b",
+    "accent": "#00b3b3",
+    "partner_brand": "Avanade (#ff5800) on opening and closing slides only",
+    "notes": "Text wordmark only, no external images. 'ILLUSTRATIVE DEMO' environment label in the header."
+  },
+  "personas": [
+    {"name": "Lucía Fernández", "role": "Customer, Madrid", "notes": "RB470N4SFE fridge freezer not cooling; WhatsApp in Spanish"},
+    {"name": "Ana Petrović", "role": "Contact centre agent, European Service Support Centre", "app": "Copilot Service workspace"},
+    {"name": "Petra Novak", "role": "Service planner (exceptions only)", "app": "Field Service"},
+    {"name": "Javier Ruiz", "role": "Service manager, TecnoServicio Madrid", "channel": "Teams"},
+    {"name": "Carlos Medina", "role": "Refrigeration technician, TecnoServicio Madrid", "app": "Field Service mobile"},
+    {"name": "Hisense Service Agent", "role": "AI agent (Copilot) on WhatsApp"}
+  ],
+  "champion_scenarios": [
+    "Consumer warranty claim / product fault arriving by WhatsApp in Contact Center",
+    "Knowledge-driven diagnosis (blocked defrost drain) and first-time fix",
+    "Repair dispatch to an authorised service partner via allocation, Scheduling Assistant and Schedule Board",
+    "Technician execution on Field Service mobile with closed-loop resolution"
+  ],
+  "pain_points": [
+    "Customers repeat their story (break → report)",
+    "Warranty isn't visible where the work happens – separate lookups, receipts, wrong payer",
+    "Nobody owns the repair – handovers to partners by phone/email, customers chase",
+    "Repeat visits and outcomes that aren't confirmed or measured"
+  ],
+  "framing": "Classic break → report → fix: 'My fridge has stopped cooling – how quickly can someone fix it?' Today: Report → Verify warranty → Assign & schedule → Fix & close, each with broken handoffs.",
+  "golden_path_steps": [
+    {"step": 1, "screen": "Omnichannel Agent Dashboard", "action": "Explore work items, sentiment, queues", "user_sees": "Incoming WhatsApp notification after ~7s"},
+    {"step": 2, "screen": "Incoming conversation toast", "action": "Accept", "user_sees": "Conversation session with Spanish transcript + English translation"},
+    {"step": 3, "screen": "Communication panel", "action": "Click rating-label photo or Hybris card", "user_sees": "OCR result (serial HS24R03118342) and live warranty card"},
+    {"step": 4, "screen": "Copilot pane", "action": "Summarise this conversation in English", "user_sees": "Translated, cited summary"},
+    {"step": 5, "screen": "Communication panel", "action": "Send Copilot suggested reply (ES)", "user_sees": "Lucía replies; sentiment moves Negative → Neutral"},
+    {"step": 6, "screen": "Case CAS-10511-M4R8T2", "action": "Open case tab", "user_sees": "AI-filled fields banner, Hybris card, BPF, fulfilment milestones, timeline"},
+    {"step": 7, "screen": "Case", "action": "Create Work Order", "user_sees": "Carried-over fields incl. warranty & payer; switch to Field Service"},
+    {"step": 8, "screen": "Work order 00004912", "action": "Allocation runs → Why this partner", "user_sees": "Scored partners; TecnoServicio Madrid owner"},
+    {"step": 9, "screen": "Scheduling Assistant → Schedule Board", "action": "Book & exit (Carlos, Thu 10/12 09:00–11:00)", "user_sees": "Booking drops onto board; WhatsApp confirmation; ownership banner"},
+    {"step": 10, "screen": "Teams pane", "action": "New linked chat", "user_sees": "Javier confirms kit, SharePoint checklist, timeline entry"},
+    {"step": 11, "screen": "Field Service mobile", "action": "View as technician → open booking", "user_sees": "AI job briefing + live warranty on the job"},
+    {"step": 12, "screen": "Field Service mobile", "action": "Travel → In Progress → tasks, fault code, 2 photos, signature → Complete", "user_sees": "Validation, completion, live feed of downstream updates"},
+    {"step": 13, "screen": "Case (desktop)", "action": "Back to desktop", "user_sees": "Case auto-resolved on customer confirmation; 5/5 survey; green ownership banner"}
+  ],
+  "sample_data": {"cases": 25, "work_orders": 23, "bookings": 31, "bookable_resources": 11, "accounts": 29, "contacts": 19, "customer_assets": 13, "knowledge_articles": 8, "activities": 7},
+  "features": ["WhatsApp in Contact Center", "AI agent + real-time translation", "Sentiment analysis", "Copilot summaries & grounded Q&A", "Live Hybris warranty card (extension)", "Case → Work order", "Partner allocation scoring (extension)", "Scheduling Assistant", "Schedule Board with map", "Teams linked chat", "Field Service mobile with Copilot job briefing", "Dashboards & Omnichannel historical analytics", "Closed-loop resolution with fulfilment milestones"],
+  "copilot_prompts": {
+    "conversation": ["Summarise this conversation in English", "What troubleshooting has been tried?", "Is the appliance in warranty?", "What's Lucía's history with Hisense?", "How do I fix a fridge that isn't cooling?"],
+    "case": ["Summarise this case", "What similar cases have been resolved?", "Is the appliance in warranty?", "What's the next action and who owns it?", "Draft a WhatsApp update for Lucía"],
+    "work_order": ["Summarise this work order", "Why was TecnoServicio Madrid selected?", "Which technician is the best fit?", "What should the technician check first?"],
+    "csw_dashboard": ["What's in my queue right now?", "Which conversations have negative sentiment?", "Summarise my open cases by priority"],
+    "fs_dashboard": ["Which work orders are unscheduled?", "Show partner capacity in Madrid this week", "What is our first-time fix rate by partner?"]
+  },
+  "microsoft_references": [
+    "https://learn.microsoft.com/dynamics365/contact-center/administer/configure-whatsapp-acs",
+    "https://learn.microsoft.com/dynamics365/customer-service/administer/configure-sentiment-analysis",
+    "https://learn.microsoft.com/dynamics365/field-service/create-work-order",
+    "https://learn.microsoft.com/dynamics365/field-service/schedule-board-tab-settings",
+    "https://learn.microsoft.com/dynamics365/field-service/mobile/overview",
+    "https://learn.microsoft.com/dynamics365/field-service/copilot-overview"
+  ],
+  "build_notes": [
+    "Schedule Board: filter pane (characteristics/rating, territories, org units), drag bookings to reschedule or reassign (15-min snap, characteristic and overlap checks), drag open requirements onto the board to book, interactive map (pan/zoom, live technician GPS, booking/requirement pins with popups, routes, layers).",
+    "Hero booking times are dynamic – rescheduling updates the banner, Copilot, WhatsApp, timeline and the mobile day.",
+    "Guide bar auto-progresses (completing a step completes earlier ones) and never jumps back behind a manually selected step.",
+    "Single self-contained HTML, offline, no external assets (~330 KB).",
+    "Parts journey intentionally dropped per scope decision: first-time fix, no SAP parts exception.",
+    "Customer locale Spain (EUR, dd/mm/yyyy, Spanish customer side with English subtitles); agent screens in English.",
+    "QA hook: append #qa=<state> (conv, case, wo, sa, sb, teams, mob, mobtasks, mobdone, desk, fsdash, csa, close0) to jump to a state.",
+    "Built from build parts in the session workspace; reference template: templates/service-scenarios/customer-service-hub-reference.html."
+  ]
+}

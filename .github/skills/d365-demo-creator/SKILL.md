@@ -11,6 +11,7 @@ The bar for every demo: **someone watching should believe they are looking at a 
 
 Reference implementation: `templates/service-scenarios/customer-service-hub-reference.html` (Flora Food Group – Customer Service Hub). Reuse its structure, CSS and component patterns; do not restart from a blank page.
 
+"What good looks like" examples: `existing-demos/hisense/` – `Hisense_D365_Repair_Journey_Demo.html` (full click-through across Contact Centre, Customer Service and Field Service, with its `.spec.json`) and `Hisense_5min_Client_Demo.html` (short client-facing version). Match their level of realism, story flow and polish.
 ---
 
 ## 🎯 START HERE
