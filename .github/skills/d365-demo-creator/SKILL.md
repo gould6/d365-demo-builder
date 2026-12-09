@@ -12,7 +12,8 @@ The bar for every demo: **someone watching should believe they are looking at a 
 Reference implementation: `templates/service-scenarios/customer-service-hub-reference.html` (Flora Food Group – Customer Service Hub). Reuse its structure, CSS and component patterns; do not restart from a blank page.
 
 "What good looks like" examples: `existing-demos/hisense/` – `Hisense_D365_Repair_Journey_Demo.html` (full click-through across Contact Centre, Customer Service and Field Service, with its `.spec.json`) and `Hisense_5min_Client_Demo.html` (short client-facing version). Match their level of realism, story flow and polish.
----
+
+**Running outside the repo:** if these paths don't exist locally, fetch them from GitHub instead – do not skip them. Base URL `https://raw.githubusercontent.com/gould6/d365-demo-builder/main/` + the path (URL-encode spaces, e.g. `reference/screenshots/field%20service/`). List folder contents via `https://api.github.com/repos/gould6/d365-demo-builder/contents/<path>`. Save the finished demo in the user's chosen folder, not the repo.---
 
 ## 🎯 START HERE
 
